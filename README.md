@@ -2,6 +2,26 @@
 
 This project provides a SOAP API implementation for a Trello-like application. It's a SOAP version of an existing REST API with equivalent functionality.
 
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![SOAP](https://img.shields.io/badge/SOAP-WSDL-0A7BBB)
+![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?logo=openapiinitiative&logoColor=white)
+
+![Terminal output of tests/test.js: 42 SOAP and REST comparison tests passing](docs/screenshots/test-run.png)
+
+*A full run of `tests/test.js` against the running SOAP and REST servers (filtered to the result lines).*
+
+## Screenshots
+
+![Terminal output of client/example.js creating a user, logging in, and creating a board, list, card and comment over SOAP](docs/screenshots/client-example.png)
+
+*The example client (`client/example.js`) walking through the SOAP operations against a running server.*
+
+![Swagger UI of the companion REST API listing the Authentication, Users and Boards endpoints](docs/screenshots/rest-swagger.png)
+
+*Swagger UI of the companion REST API (`npm run start:rest`), which the tests use for comparison.*
+
 ## Project Structure
 
 ```
